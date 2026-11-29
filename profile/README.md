@@ -14,7 +14,7 @@ While no all of that tools works today, we want you to help shape the roadmap fo
 </div>
 <br><br>
 <p align="center">
-  <a href="https://ai-agentic-applications.github.io/onboarding">
+  <a href="https://ai-agentic-applications.com/onboarding/">
     <img src="join_aaa.png" alt="Image description" width="260" />
   </a>
 </p>
