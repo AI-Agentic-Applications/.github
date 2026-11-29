@@ -1,4 +1,4 @@
-<a href="https://ai-agentic-applications.com/)>
+<a href="https://ai-agentic-applications.com/">
   <img src="Header_community.jpeg" alt="Image description" width="100%" />
 </a>
 <div align="center">
