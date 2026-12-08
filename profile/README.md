@@ -1,16 +1,13 @@
-<a href="https://ai-agentic-applications.com/">
+
   <img src="Header_community.jpeg" alt="Image description" width="100%" />
-</a>
+
 <div align="center">
-  <p>
+  <h2>
 AI Agentic Applications runs on open principles. 
-    </p>
-  <p>
+    <br>  <br>
 We believe a tool is only as good as its users' understanding of it. 
-     </p>
-  <p>
-While no all of that tools works today, we want you to help shape the roadmap for tomorrow.
-    </p>
+     </h2>
+
 </div>
 <br><br>
 <p align="center">
